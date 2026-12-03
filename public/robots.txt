@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin-jamplast
+Disallow: /api/
+
+Sitemap: https://peletizados.jamplast-sas.workers.dev/sitemap.xml

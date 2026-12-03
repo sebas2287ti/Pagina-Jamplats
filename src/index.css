@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+  --jamplast-oscuro: #1c7605;
+  --jamplast-medio: #4ea505;
+  --jamplast-claro: #85d208;
+}

@@ -1,0 +1,22 @@
+# Dependencias y compilaciones
+node_modules/
+dist/
+.cloudflare/
+.wrangler/
+
+# Variables de entorno
+.env
+.env.*
+
+# Datos sensibles, credenciales cifradas y registros locales del servidor
+server/data/*.json
+server/data/session.key
+
+# Archivos subidos localmente (se mantiene la carpeta con .gitkeep)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Archivos temporales del sistema operativo y logs
+*.log
+.DS_Store
+Thumbs.db
